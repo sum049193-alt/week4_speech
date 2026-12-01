@@ -1,0 +1,3 @@
+gradio==6.32.0
+groq==1.7.0
+SpeechRecognition==3.18.0
